@@ -1,19 +1,15 @@
 {
-  "name": "ذكرى صلاة",
-  "short_name": "ذكرى صلاة",
-  "description": "متابعة الصلوات والأذكار وصدقة جارية",
+  "name": "رفيق الصلاة",
+  "short_name": "رفيق الصلاة",
+  "description": "متابعة الصلوات والأذكار والورد القرآني",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#12372a",
   "theme_color": "#12372a",
   "lang": "ar",
   "dir": "rtl",
   "icons": [
-    {
-      "src": "assets/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
+    {"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
   ]
 }

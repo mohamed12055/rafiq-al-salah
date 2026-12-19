@@ -1,11 +1,14 @@
-const CACHE = "zikra-salat-v1";
+const CACHE = "rafiq-al-salah-v1";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./manifest.webmanifest",
-  "./assets/icon.svg"
+  "./assets/icon.svg",
+  "./data/adhkar.json",
+  "./data/sources.json",
+  "./data/quran-uthmani.json"
 ];
 
 self.addEventListener("install", event => {
@@ -27,10 +30,14 @@ self.addEventListener("fetch", event => {
   event.respondWith(
     fetch(event.request)
       .then(response => {
-        const copy = response.clone();
-        caches.open(CACHE).then(cache => cache.put(event.request, copy));
+        if (response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE).then(cache => cache.put(event.request, copy));
+        }
         return response;
       })
-      .catch(() => caches.match(event.request).then(result => result || caches.match("./index.html")))
+      .catch(() => caches.match(event.request).then(result =>
+        result || (event.request.mode === "navigate" ? caches.match("./index.html") : new Response("", { status: 503 }))
+      ))
   );
 });
