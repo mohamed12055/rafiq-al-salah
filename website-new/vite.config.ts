@@ -3,6 +3,7 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  base: './',
   plugins:[
     react(),
     VitePWA({
@@ -12,11 +13,11 @@ export default defineConfig({
         short_name:'رفيق الصلاة',
         lang:'ar',
         dir:'rtl',
-        start_url:'/',
+        start_url:'./',
         display:'standalone',
         background_color:'#12372a',
         theme_color:'#12372a',
-        icons:[{src:'/icon.svg',sizes:'any',type:'image/svg+xml',purpose:'any maskable'}],
+        icons:[{src:'./icon.svg',sizes:'any',type:'image/svg+xml',purpose:'any maskable'}],
       },
       workbox:{
         globPatterns:['**/*.{js,css,html,json,svg}'],
