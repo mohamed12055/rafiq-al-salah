@@ -1,0 +1,7 @@
+[
+  {"id":"parents","category":"الوالدين","categoryEn":"Parents","text":"رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا","count":null,"source":"القرآن الكريم، سورة الإسراء، الآية 24","type":"quran"},
+  {"id":"forgivenes","category":"المغفرة","categoryEn":"Forgiveness","text":"رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ","count":null,"source":"القرآن الكريم، سورة البقرة، الآية 201","type":"quran"},
+  {"id":"distress","category":"تفريج الكرب","categoryEn":"Distress","text":"رَبِّ إِنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ","count":null,"source":"القرآن الكريم، سورة الأنبياء، الآية 83","type":"quran"},
+  {"id":"provision","category":"الرزق","categoryEn":"Provision","text":"رَبِّي لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ","count":null,"source":"القرآن الكريم، سورة الأنبياء، الآية 89","type":"quran"},
+  {"id":"deceased","category":"الوالدين","categoryEn":"Parents","text":"اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ","count":null,"source":"صحيح مسلم، دعاء الميت","type":"sunnah"}
+]

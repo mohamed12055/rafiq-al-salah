@@ -1,19 +1,24 @@
 {
   "quran": {
-    "edition": "quran-uthmani",
+    "edition": "Tanzil-compatible quran-uthmani",
     "provider": "Al-Quran Cloud",
-    "url": "https://alquran.cloud",
-    "download_url": "https://api.alquran.cloud/v1/quran/quran-uthmani",
-    "downloaded_at": "2026-12-19",
-    "license_note": "نص القرآن الكريم معروض كمحتوى ديني عام؛ يرجى الرجوع إلى مصحف معتمد عند الاختلاف."
+    "provider_url": "https://alquran.cloud",
+    "api_url": "https://api.alquran.cloud/v1/quran/quran-uthmani",
+    "license_note": "The Quranic text is preserved without editorial alteration. This bundled copy is an Uthmani edition obtained from Al-Quran Cloud."
   },
   "prayer_times": {
-    "provider": "Aladhan",
-    "url": "https://aladhan.com",
-    "offline_note": "يتم استخدام مواقيت مخزنة سابقًا إذا تعذر الاتصال؛ حساب الموقع جديد يتطلب خدمة إنترنت."
+    "library": "Adhan",
+    "library_url": "https://github.com/batoulapps/adhan-js",
+    "method_note": "Calculation parameters are selected by the user or defaulted to Umm Al-Qura University."
   },
   "adhkar": {
-    "reference": "حصن المسلم ومصادر السنة الصحيحة",
-    "review_note": "تمت إضافة الأذكار كنصوص قصيرة؛ تدقيق نسخة إعلامية مفصلة مطلوب قبل الاعتماد الديني الرسمي."
+    "sources": [
+      "Hisn al-Muslim",
+      "Sahih al-Bukhari",
+      "Sahih Muslim",
+      "Sunan Abi Dawud",
+      "Jami at-Tirmidhi"
+    ],
+    "review_note": "Text is limited to widely established supplications. The final wording and repetition counts should receive scholarly review before a commercial release."
   }
 }

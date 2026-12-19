@@ -1,147 +1,16 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#12372a">
-  <meta name="description" content="رفيق الصلاة - متابعة الصلوات والأذكار والورد القرآني وذكر والدك في دعائك">
-  <title>رفيق الصلاة | صدقة جارية</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <header class="hero" id="top">
-    <nav class="nav container" aria-label="القائمة الرئيسية">
-      <a class="brand" href="#top">
-        <img src="assets/icon.svg" alt="" width="44" height="44">
-        <span>رفيق الصلاة</span>
-      </a>
-      <div class="nav-links">
-        <a href="#prayers">الصلوات</a>
-        <a href="#adhkar">الأذكار</a>
-        <a href="#quran">القرآن</a>
-        <button class="install-mini" id="installButton" type="button">تثبيت التطبيق</button>
-      </div>
-    </nav>
-
-    <div class="container hero-grid">
-      <section class="hero-copy">
-        <p class="eyebrow">صدقة جارية • ذكرى طيبة في ميزان حسنات والدنا</p>
-        <h1>رفيقك اليومي للذكر والصلاة والطمأنينة.</h1>
-        <p class="lead">تابع صلواتك وأذكارك ووردك القرآني، وادعُ لوالدك بصدق من قلبك.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#prayers">ابدأ المتابعة</a>
-          <a class="button secondary" href="#quran">اقرأ القرآن</a>
-        </div>
-        <p class="status-line" id="networkStatus" role="status">جارٍ التحقق من الاتصال…</p>
-      </section>
-
-      <section class="phone" aria-label="معاينة التطبيق">
-        <div class="phone-speaker"></div>
-        <div class="phone-screen">
-          <div class="phone-head">
-            <div><small>السلام عليكم</small><strong id="phoneDate">اليوم</strong></div>
-            <span class="moon" aria-hidden="true">☾</span>
-          </div>
-          <article class="next-prayer">
-            <small>الصلاة القادمة</small>
-            <strong id="nextPrayerName">يتحدد بموقعك</strong>
-            <time id="nextPrayerTime">--:--</time>
-          </article>
-          <div class="mini-grid">
-            <article><span id="miniPrayers">0</span><small>صلوات اليوم</small></article>
-            <article><span id="miniStreak">0</span><small>أيام متصلة</small></article>
-          </div>
-          <button class="phone-location" id="phoneLocation" type="button">تحديد الموقع للمواقيت</button>
-        </div>
-      </section>
-    </div>
-  </header>
-
-  <main>
-    <section id="prayers" class="section">
-      <div class="container">
-        <header class="section-heading">
-          <div><p class="eyebrow dark">متابعة يومية</p><h2>صلوات اليوم</h2></div>
-          <div class="progress-text" id="progressText">0 من 5</div>
-        </header>
-        <div class="progress" aria-label="نسبة الإنجاز"><span id="progressBar"></span></div>
-        <p class="location-note" id="locationNote">اسمح بتحديد الموقع لتحديث مواقيت الصلاة حسب موقعك.</p>
-        <div class="prayer-grid" id="prayerList"></div>
-      </div>
-    </section>
-
-    <section id="adhkar" class="section soft">
-      <div class="container">
-        <header class="section-heading">
-          <div><p class="eyebrow dark">أوراد محفوظة</p><h2>الأذكار</h2></div>
-        </header>
-        <div class="tabs" id="adhkarTabs" aria-label="أقسام الأذكار"></div>
-        <div class="adhkar-list" id="adhkarList"></div>
-      </div>
-    </section>
-
-    <section id="quran" class="section">
-      <div class="container">
-        <header class="section-heading">
-          <div><p class="eyebrow dark">القرآن الكريم • كاملًا ومتاحًا دون اتصال</p><h2>الورد القرآني</h2></div>
-        </header>
-        <div class="quran-toolbar">
-          <label>
-            اختر السورة
-            <select id="surahSelect"><option>جارٍ تحميل السور…</option></select>
-          </label>
-          <label>
-            ابحث في النص
-            <input id="quranSearch" type="search" placeholder="اكتب كلمة من الآية">
-          </label>
-        </div>
-        <article class="quran-card" id="quranCard">
-          <p class="loading">جارٍ تحميل النص المرفق من مصحف عثماني متاح دون اتصال…</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section soft">
-      <div class="container dua-grid">
-        <article>
-          <p class="eyebrow dark">دعاء من القلب</p>
-          <h2>اللهم اغفر له وارحمه</h2>
-          <p>اكتب نية الدعاء لوالدك؛ تحفظ هذه المذكرة على هذا الجهاز فقط ولا تُرسل إلى أي خادم.</p>
-          <textarea id="duaText" rows="4" placeholder="اللهم اجعل قبره روضة من رياض الجنة..."></textarea>
-          <button class="button primary" id="saveDua" type="button">حفظ الدعاء على الجهاز</button>
-          <p class="saved-note" id="duaSaved" role="status"></p>
-        </article>
-        <article class="hadith-card">
-          <p class="eyebrow">حديث</p>
-          <blockquote>«إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثٍ: صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ.»</blockquote>
-          <cite>رواه مسلم</cite>
-        </article>
-      </div>
-    </section>
-
-    <section id="download" class="download-section">
-      <div class="container download-card">
-        <div>
-          <p class="eyebrow">تثبيت مباشر</p>
-          <h2>استخدم رفيق الصلاة على هاتفك</h2>
-          <p>يمكن تثبيت النسخة الويبية الآن، وسيظهر تحميل APK عند توفر نسخة Android مبنية فعليًا.</p>
-        </div>
-        <div class="download-actions">
-          <button class="button light" id="installButtonBottom" type="button">تثبيت النسخة الويبية</button>
-          <a class="apk-button unavailable" id="apkLink" href="#" role="link" aria-disabled="true">APK قيد/لم يتم بناؤه بعد</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <p>اللهم اغفر له وارحمه وعافه واعف عنه</p>
-      <small>رفيق الصلاة • صدقة جارية</small>
-    </div>
-  </footer>
-  <script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12372A" />
+    <meta name="description" content="الموقع الرسمي لمشروع رفيق الصلاة" />
+    <title>رفيق الصلاة | Rafiq Al-Salah</title>
+    <script type="module" crossorigin src="/assets/index-CSjtsX1t.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DfANcDx3.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>
