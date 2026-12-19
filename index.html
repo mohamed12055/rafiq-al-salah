@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12372a">
+  <meta name="description" content="تطبيق لمتابعة الصلوات والأذكار ولوحظها لوالدك رحمة الله عليه">
+  <title>ذكرى صلاة - صدقة جارية</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav container" aria-label="القائمة الرئيسية">
+      <a class="brand" href="#top" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark">س</span>
+        <span>ذكرى صلاة</span>
+      </a>
+      <a class="nav-download" href="#download">نزّل التطبيق</a>
+    </nav>
+
+    <main id="top" class="container hero-grid">
+      <section class="hero-copy">
+        <p class="eyebrow">صدقة جارية • لتبقى ذكرى الخير حية</p>
+        <h1>الذكرى تُطيل، والصلاة تُنير، والدعاء يصل إلى من نحب.</h1>
+        <p class="lead">رفيق يومي لمتابعة الصلوات والأذكار، ومشاركة الأجر مع والدك رحمه الله.</p>
+        <div class="hero-actions">
+          <button id="installButton" class="button primary" type="button">تحميل التطبيق</button>
+          <a class="button secondary" href="#tracker">ابدأ المتابعة</a>
+        </div>
+        <p class="dad-note">اللهم اجعلها في ميزان حسنات والدنا وإهداءً يصله دائمًا.</p>
+      </section>
+
+      <section class="phone" aria-label="معاينة التطبيق">
+        <div class="phone-speaker"></div>
+        <div class="phone-screen">
+          <div class="phone-head">
+            <div>
+              <small>السلام عليكم</small>
+              <strong id="phoneDate">اليوم</strong>
+            </div>
+            <button class="moon" type="button" aria-label="الوضع الليلي">☾</button>
+          </div>
+          <article class="next-prayer">
+            <small>الصلاة القادمة</small>
+            <strong id="nextPrayerName">المغرب</strong>
+            <time id="nextPrayerTime">--:--</time>
+          </article>
+          <div class="mini-grid">
+            <article><span>٥</span><small>صلوات اليوم</small></article>
+            <article><span id="miniStreak">0</span><small>يوم متواصل</small></article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </header>
+
+  <section id="tracker" class="tracker-section">
+    <div class="container">
+      <header class="section-heading">
+        <div>
+          <p class="eyebrow dark">متابعة يومية</p>
+          <h2>صلوات اليوم</h2>
+        </div>
+        <div id="progressText" class="progress-text">0 من 5</div>
+      </header>
+      <div class="progress"><span id="progressBar"></span></div>
+      <div id="prayerList" class="prayer-grid"></div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container feature-grid">
+      <article>
+        <span class="feature-icon">أذكار</span>
+        <h3>أذكار الصباح والمساء</h3>
+        <p>أذكار مختارة مع عدّاد بسيط يساعدك على الاستمرار.</p>
+      </article>
+      <article>
+        <span class="feature-icon">قرآن</span>
+        <h3>وردك اليومي</h3>
+        <p>آية مختارة كل يوم لتملأ قلبك ووقتك بالخير.</p>
+      </article>
+      <article>
+        <span class="feature-icon">دعاء</span>
+        <h3>هدية لوالدك</h3>
+        <p>تسجل صلواتك وأعمالك وتحولها إلى ذكرى خالدة خيرها.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="verse-section">
+    <div class="container verse-card">
+      <p id="verseText">﴿ وَمَا أَتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا ﴾</p>
+      <strong id="verseRef">سورة الحشر • آية ٧</strong>
+    </div>
+  </section>
+
+  <section id="download" class="download-section">
+    <div class="container download-card">
+      <div>
+        <p class="eyebrow">متاح الآن</p>
+        <h2>اجعل ذكرى الصلاة أقرب إليك</h2>
+        <p>يمكن تثبيت التطبيق مباشرة من المتصفح، أو تحميله كملف APK عند إتاحة الإصدار الرسمي.</p>
+      </div>
+      <div class="download-actions">
+        <button id="installButtonBottom" class="button light" type="button">تثبيت التطبيق</button>
+        <a class="apk-button" href="downloads/app.apk" download>تحميل APK</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>اللهم اغفر له وارحمه وعافه واعف عنه</p>
+      <small>ذكرى صلاة • صدقة جارية</small>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
