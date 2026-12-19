@@ -1,0 +1,24 @@
+{
+  "quran": {
+    "edition": "Tanzil-compatible quran-uthmani",
+    "provider": "Al-Quran Cloud",
+    "provider_url": "https://alquran.cloud",
+    "api_url": "https://api.alquran.cloud/v1/quran/quran-uthmani",
+    "license_note": "The Quranic text is preserved without editorial alteration. This bundled copy is an Uthmani edition obtained from Al-Quran Cloud."
+  },
+  "prayer_times": {
+    "library": "Adhan",
+    "library_url": "https://github.com/batoulapps/adhan-js",
+    "method_note": "Calculation parameters are selected by the user or defaulted to Umm Al-Qura University."
+  },
+  "adhkar": {
+    "sources": [
+      "Hisn al-Muslim",
+      "Sahih al-Bukhari",
+      "Sahih Muslim",
+      "Sunan Abi Dawud",
+      "Jami at-Tirmidhi"
+    ],
+    "review_note": "Text is limited to widely established supplications. The final wording and repetition counts should receive scholarly review before a commercial release."
+  }
+}
