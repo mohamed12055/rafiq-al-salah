@@ -1,15 +1,13 @@
 # رفيق الصلاة | Rafiq Al-Salah
 
-مشروع إسلامي يحتوي على تطبيق Android وموقع مستقل.
+مشروع إسلامي يحتوي على تطبيق Android فقط.
 
 ## المجلدات
 
 - `app/`: مشروع React وCapacitor لتطبيق Android.
 - `app/android/`: مشروع Android المرتبط بالتطبيق.
-- `website-new/`: مصدر الموقع المستقل.
 - `shared-data/`: مصادر البيانات: القرآن والأذكار والأدعية ومعلومات المصادر.
 - `deliverables/`: نسخ التسليم، ويشمل APK المبني للاختبار.
-- جذر المستودع: نسخة الموقع المبنية المنشورة على GitHub Pages.
 
 ## تشغيل التطبيق
 
@@ -17,20 +15,6 @@
 cd app
 npm install
 npm run dev
-npm run build
-```
-
-## تشغيل الموقع
-
-```powershell
-cd website-new
-npm install
-npm run dev
-```
-
-أو بناء النسخة المنشورة:
-
-```powershell
 npm run build
 ```
 
@@ -56,12 +40,6 @@ app/android/app/build/outputs/apk/debug/app-debug.apk
 
 ```text
 deliverables/Rafiq-Al-Salah-v1.0.apk
-```
-
-نسخة APK المنشورة:
-
-```text
-downloads/Rafiq-Al-Salah.apk
 ```
 
 ## البيانات الدينية
