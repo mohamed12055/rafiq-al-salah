@@ -1,7 +1,6 @@
-.gradle/
-android/.gradle/
-android/local.properties
-android/build/
-android/app/build/
 node_modules/
+dist/
+.gradle/
+build/
+local.properties
 *.log
